@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+publish_aot/
+*.user
+probe.txt
+render-error.txt
